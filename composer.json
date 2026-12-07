@@ -1,0 +1,15 @@
+{
+  "name": "inboxroad/laravel-driver",
+  "description": "Inboxroad Email API transport for Laravel Mail",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "illuminate/http": "^11.0 || ^12.0",
+    "illuminate/mail": "^11.0 || ^12.0",
+    "illuminate/support": "^11.0 || ^12.0",
+    "symfony/mailer": "^7.0"
+  },
+  "autoload": { "psr-4": { "Inboxroad\\Laravel\\": "src/" } },
+  "extra": { "laravel": { "providers": ["Inboxroad\\Laravel\\InboxroadServiceProvider"] } }
+}
